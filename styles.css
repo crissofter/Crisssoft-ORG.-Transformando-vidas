@@ -1,0 +1,140 @@
+/* ===== Reset básico ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #2c6e49;;
+}
+
+/* ===== Containers ===== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Cabeçalho ===== */
+.header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav__list {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav__list a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.nav__list a:hover {
+  color: #2c6e49;
+}
+
+/* ===== Botões ===== */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.btn--primary {
+  background: #2c6e49;
+  color: #fff;
+}
+
+.btn--primary:hover {
+  background: #24583b;
+  transform: scale(1.05);
+}
+
+.btn--secondary {
+  background: #ffb703;
+  color: #222;
+}
+
+.btn--secondary:hover {
+  background: #f4a100;
+  transform: scale(1.05);
+}
+
+.btn--link {
+  color: #2c6e49;
+  text-decoration: underline;
+}
+
+/* ===== Formulário ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+input, select {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+.mensagem {
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+/* ===== Rodapé ===== */
+.footer {
+  background: #1b4332;
+  color: #fff;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+
+.footer a {
+  color: #ffb703;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 768px) {
+  .nav__list {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+}

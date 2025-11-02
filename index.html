@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Plataforma digital para conectar ONGs, voluntários e doadores."/>
+  <title>Crissoft ONG</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header__content">
+      <h1>
+        CRISSOFT
+        <img src="img/logo-crissoft48x48jpg.jpg" alt="Logo da ONG"/>
+        ONG
+      </h1>
+
+      <nav class="nav"aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="cadastro.html">Seja Voluntário</a></li>
+          <li><a href="#doar"class="btn btn--primary">Doar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__content">
+      <div class="hero_text">
+        <h2 id="hero-title">Transforme o mundo com pequenas ações</h2>
+        <p>
+          Conectamos pessoas e organizações para criar impacto social real.
+          Junte-se a nós e faça parte dessa mudança!
+        </p>
+        <a href="#projetos"class="btn btn--secondary">Ver Projetos</a>
+      </div>
+      <img src="img/foto frontal do site_resized.png"alt="Voluntários ajudando em um projeto social" class="hero_image"/>
+    </div>
+  </section>
+
+
+  <main>
+    <section id="projetos" class="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projetos em Destaque</h2>
+
+        <div class="projects__grid">
+          <article class="project-card">
+            <img src="img/limpeza-praia_resized.png" alt="Ação de limpeza de praia" />
+            <h3>Limpeza das Praias</h3>
+            <p>Mutirão mensal de voluntários para preservar o meio ambiente.</p>
+            <a href="#" class="btn btn--link">Saiba mais</a>
+          </article>
+
+          <article class="project-card">
+            <img src="img/criancas_estudando_resized (1).png" alt="Crianças estudando" />
+            <h3>Educação para Todos</h3>
+            <p>Oficinas e reforço escolar para crianças em situação de vulnerabilidade.</p>
+            <a href="#" class="btn btn--link">Saiba mais</a>
+          </article>
+
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600"
+              alt="Reflorestamento com voluntários" />
+            <h3>Reflorestar o Futuro</h3>
+            <p>Plantio de árvores e educação ambiental em comunidades locais.</p>
+            <a href="#" class="btn btn--link">Saiba mais</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <section id="sobre" class="cta" aria-label="Sobre a ONG">
+    <div class="container cta__content">
+      <h2>Sobre a Crissoft ONG</h2>
+      <p>
+        A Crissoft ONG é uma organização sem fins lucrativos dedicada a promover o
+        voluntariado e conectar pessoas a causas sociais que transformam vidas.
+      </p>
+      </ul style="list-style:nome; margin-top: 1rem;">
+
+      <li>Endereco: Rua: das Arraias, 123- Cabo Frio/RJ</li>
+      <li>Telefone: (22) 99263-7924</li>
+
+      <li>E-mail: <a href="mailto:crissofter@users.noreply.github.com">crissofter@users.noreply.github.com</li>
+
+      </ul>
+
+  </section>
+
+
+  <section id="voluntario" class="cta" aria-label="Chamada para voluntariado">
+    <div class="container cta__content">
+      <h2>Quer fazer parte?</h2>
+      <p>Cadastre-se como voluntário e ajude a transformar vidas.</p>
+      <a href="cadastro.html" class="btn btn--primary">Cadastrar Voluntário</a>
+    </div>
+  </section>
+
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__content">
+      <p>&copy; 2025 Crissoft ONG. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
