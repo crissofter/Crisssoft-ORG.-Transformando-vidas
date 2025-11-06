@@ -1,0 +1,178 @@
+# 💙 Crissoft ORG - Transformando Vidas  
+**Entrega: Experiência Prática I - ADS05**
+
+
+
+## 🏛️ Contexto e Relevância
+
+O **terceiro setor brasileiro** representa uma força econômica e social significativa, movimentando mais de **R$ 15 bilhões anuais** e empregando aproximadamente **3 milhões de pessoas**.  
+Segundo o **Instituto Brasileiro de Geografia e Estatística (IBGE)**, existem mais de **820 mil organizações da sociedade civil** no país, sendo que apenas **30% possuem presença digital adequada**.
+
+Essa realidade apresenta uma oportunidade única para aplicar conhecimentos de **desenvolvimento front-end** em um contexto **socialmente relevante**.  
+Muitas Organizações Não Governamentais (ONGs) enfrentam limitações orçamentárias e técnicas que impedem o desenvolvimento de **plataformas digitais profissionais**, essenciais para ampliar seu alcance, captar recursos e engajar voluntários.
+
+
+
+## 🎯 Objetivo Geral
+
+Desenvolver uma **plataforma web completa e profissional** que permita às ONGs gerenciar suas atividades, divulgar projetos, captar recursos e engajar voluntários, aplicando de forma integrada os conceitos estudados nas unidades da disciplina.
+
+
+## 🎯 Objetivos Específicos
+
+- Aplicar fundamentos de **HTML5** na criação de estruturas semânticas complexas;  
+- Implementar layout responsivos e sistemas de design com **CSS3 avançado**;  
+- Desenvolver funcionalidades interativas com **JavaScript**;  
+- Integrar ferramentas de **versionamento e boas práticas de acessibilidade**;  
+- Simular um ambiente de **desenvolvimento profissional e colaborativo**;  
+- Produzir **documentação técnica de qualidade**.
+
+
+
+## 🌍 Visão Geral da Plataforma
+
+A plataforma será um **sistema web completo** que oferece às ONGs uma **presença digital profissional e funcional**, com diferentes perfis de usuário e funcionalidades específicas.
+
+### 👥 Personas e Casos de Uso
+
+- **Administrador da ONG:** gerenciar informações institucionais, cadastrar e editar projetos, acompanhar métricas de engajamento, gerenciar voluntários e doações.  
+- **Voluntário:** descobrir oportunidades, candidatar-se a projetos, acompanhar histórico de participação, compartilhar experiências.  
+- **Doador/Apoiador:** conhecer projetos e impactos, realizar doações on-line, acompanhar aplicação de recursos, receber relatórios de transparência.  
+- **Visitante:** conhecer a organização e seus projetos, acessar informações de contato, visualizar galeria de atividades, compartilhar conteúdo nas redes sociais.
+
+
+
+## ⚙️ Funcionalidades Principais
+
+- **Área institucional:** missão, visão e valores, histórico e conquistas, equipe e estrutura organizacional, relatórios de transparência.  
+- **Gestão de projetos:** cadastro detalhado de projetos sociais, galeria de fotos e vídeos, indicadores de impacto, sistema de categorização.  
+- **Engajamento de voluntários:** portal de oportunidades, sistema de inscrição, área do voluntário com histórico e certificados digitais.  
+- **Captação de recursos:** campanhas de arrecadação, sistema de doações on-line, metas e progresso em tempo real, relatórios de prestação de contas.  
+- **Comunicação e transparência:** blog de notícias, newsletter, área de imprensa e central de documentos públicos.
+
+
+
+## 💻 Requisitos Técnicos Gerais
+
+- **Responsividade:** design *mobile-first*, compatibilidade com tablets e desktops, breakpoints definidos, mídias adaptáveis.  
+- **Desempenho:** tempo de carregamento inferior a 5 segundos, otimização de imagens e scripts, *lazy loading*, minificação de CSS e JS.  
+- **Acessibilidade:** conformidade com **WCAG 2.1 nível AA**, suporte a leitores de tela, contraste adequado, navegação por teclado.  
+- **Segurança:** uso de HTTPS e validação de formulários.  
+- **SEO e descoberta:** meta tags otimizadas e estrutura semântica apropriada.
+
+
+## 🧩 Tecnologias Utilizadas
+
+- **HTML5**  
+- **CSS3 (Flexbox e Grid)**  
+- **JavaScript (DOM e interatividade)**  
+- **Git e GitHub**
+
+
+
+## 🗂️ Estrutura de Pastas
+
+# 💙 Crissoft ORG - Transformando Vidas  
+**Entrega: Experiência Prática I - ADS05**
+
+
+
+## 🏛️ Contexto e Relevância
+
+O **terceiro setor brasileiro** representa uma força econômica e social significativa, movimentando mais de **R$ 15 bilhões anuais** e empregando aproximadamente **3 milhões de pessoas**.  
+Segundo o **Instituto Brasileiro de Geografia e Estatística (IBGE)**, existem mais de **820 mil organizações da sociedade civil** no país, sendo que apenas **30% possuem presença digital adequada**.
+
+Essa realidade apresenta uma oportunidade única para aplicar conhecimentos de **desenvolvimento front-end** em um contexto **socialmente relevante**.  
+Muitas Organizações Não Governamentais (ONGs) enfrentam limitações orçamentárias e técnicas que impedem o desenvolvimento de **plataformas digitais profissionais**, essenciais para ampliar seu alcance, captar recursos e engajar voluntários.
+
+
+
+## 🎯 Objetivo Geral
+
+Desenvolver uma **plataforma web completa e profissional** que permita às ONGs gerenciar suas atividades, divulgar projetos, captar recursos e engajar voluntários, aplicando de forma integrada os conceitos estudados nas unidades da disciplina.
+
+
+
+## 🎯 Objetivos Específicos
+
+- Aplicar fundamentos de **HTML5** na criação de estruturas semânticas complexas;  
+- Implementar leiautes responsivos e sistemas de design com **CSS3 avançado**;  
+- Desenvolver funcionalidades interativas com **JavaScript**;  
+- Integrar ferramentas de **versionamento e boas práticas de acessibilidade**;  
+- Simular um ambiente de **desenvolvimento profissional e colaborativo**;  
+- Produzir **documentação técnica de qualidade**.
+
+
+
+## 🌍 Visão Geral da Plataforma
+
+A plataforma será um **sistema web completo** que oferece às ONGs uma **presença digital profissional e funcional**, com diferentes perfis de usuário e funcionalidades específicas.
+
+### 👥 Personas e Casos de Uso
+
+- **Administrador da ONG:** gerenciar informações institucionais, cadastrar e editar projetos, acompanhar métricas de engajamento, gerenciar voluntários e doações.  
+- **Voluntário:** descobrir oportunidades, candidatar-se a projetos, acompanhar histórico de participação, compartilhar experiências.  
+- **Doador/Apoiador:** conhecer projetos e impactos, realizar doações on-line, acompanhar aplicação de recursos, receber relatórios de transparência.  
+- **Visitante:** conhecer a organização e seus projetos, acessar informações de contato, visualizar galeria de atividades, compartilhar conteúdo nas redes sociais.
+
+
+
+## ⚙️ Funcionalidades Principais
+
+- **Área institucional:** missão, visão e valores, histórico e conquistas, equipe e estrutura organizacional, relatórios de transparência.  
+- **Gestão de projetos:** cadastro detalhado de projetos sociais, galeria de fotos e vídeos, indicadores de impacto, sistema de categorização.  
+- **Engajamento de voluntários:** portal de oportunidades, sistema de inscrição, área do voluntário com histórico e certificados digitais.  
+- **Captação de recursos:** campanhas de arrecadação, sistema de doações on-line, metas e progresso em tempo real, relatórios de prestação de contas.  
+- **Comunicação e transparência:** blog de notícias, newsletter, área de imprensa e central de documentos públicos.
+
+
+
+## 💻 Requisitos Técnicos Gerais
+
+- **Responsividade:** design *mobile-first*, compatibilidade com tablets e desktops, breakpoints definidos, mídias adaptáveis.  
+- **Desempenho:** tempo de carregamento inferior a 5 segundos, otimização de imagens e scripts, *lazy loading*, minificação de CSS e JS.  
+- **Acessibilidade:** conformidade com **WCAG 2.1 nível AA**, suporte a leitores de tela, contraste adequado, navegação por teclado.  
+- **Segurança:** uso de HTTPS e validação de formulários.  
+- **SEO e descoberta:** meta tags otimizadas e estrutura semântica apropriada.
+
+
+## 🧩 Tecnologias Utilizadas
+
+- **HTML5**  
+- **CSS3 (Flexbox e Grid)**  
+- **JavaScript (DOM e interatividade)**  
+- **Git e GitHub**
+
+## 🗂️ Estrutura de Pastas
+
+Crisssoft-ORG-Transformando-Vidas/
+│
+├── assets/
+│ ├── img/
+│ └── icons/
+│
+├── css/
+│ ├── layout.css
+│ ├── navigation.css
+│ ├── responsive.css
+│ └── variables.css
+│
+├── js/
+│ └── menu.js
+│
+├── pages/
+│ ├── sobre.html
+│ ├── projetos.html
+│ └── contato.html
+│
+└── index.html
+
+
+
+
+## 👨‍💻 Autor
+
+**Cristiano Silva**  
+[GitHub - @crissofter](https://github.com/crissofter)
+
+
